@@ -4,14 +4,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Minecraft</title>
+    <style>
+     header{
+                background-color:#0753c5;
+                color: #0A2D16;
+                text-align: center;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 1px;
+                border: 3px solid #05861b;
+            }
+            main{
+                background-color:#06aa50;
+                color: #4A054F;
+                text-align: center;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 1px;
+                display: flex;
+                border: 3px solid #5A3C68;
+            }
+            img{
+                width: 200px;
+                height: 300px;
+            }
+            .artigo-autor{
+                font-weight: bold;
+            }
+    </style>
+
+
+
+
+    
 </head>
 <body>
+    <header>
     <h1>Minecraft</h1>  
     <p>Fernando </p><br>
+   </header>
+   <main>
     <a href="https://www.minecraft.net/pt-br">Veja mais</a><br>
-    <img src="https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2023/10/23/minecraft-capa-uvhf326u6qg1.jpg" alt="minecraft" widht="800px" height="500px">
+    <img src="https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2023/10/23/minecraft-capa-uvhf326u6qg1.jpg" alt="minecraft" widht="800px" height="500px"><br>
+    <button>❤️ <span> 0 </span>​ </button>    
+</main>
 </body>
-<button>❤️ <span> 0 </span>​ </button>
+
 <script>
         const botao = document.querySelector("button");
         botao.addEventListener("click", botaoClicado);
